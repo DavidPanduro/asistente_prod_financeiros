@@ -1,0 +1,1 @@
+postgresql://postgres:20xxxxxxxxxx@136.xx.xx.xxx:5432/postgres?sslmode=disable

@@ -1,0 +1,9 @@
+producto,categoria,ingreso_minimo,tasa_interes,plazo_maximo,beneficios,descripcion
+Cuenta de Ahorros,Cuentas,0,No aplica,No aplica,Disponibilidad inmediata,Ideal para ahorrar dinero y realizar depósitos.
+Cuenta Corriente,Cuentas,1000,No aplica,No aplica,Acceso a chequera y transferencias,Cuenta para operaciones frecuentes.
+Tarjeta Clásica,Tarjetas,1500,3.20% mensual,No aplica,Compras nacionales e internacionales,Tarjeta para uso cotidiano.
+Tarjeta Gold,Tarjetas,3500,2.80% mensual,No aplica,Programa de puntos y seguros,Ideal para clientes con mayores ingresos.
+Préstamo Personal,Créditos,2000,2.10% mensual,48 meses,Desembolso rápido,Financia gastos personales.
+Préstamo Vehicular,Créditos,3000,1.50% mensual,60 meses,Financiamiento de vehículos nuevos y usados,Ideal para comprar un automóvil.
+Depósito a Plazo Fijo,Inversiones,1000,5.50% anual,36 meses,Rendimiento garantizado,Inversión de bajo riesgo.
+Fondo de Inversión Conservador,Inversiones,5000,Rendimiento variable,No aplica,Diversificación y gestión profesional,Para inversionistas con perfil conservador.

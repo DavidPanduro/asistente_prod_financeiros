@@ -1,4 +1,5 @@
 # 🤖 Asistente Inteligente para Asesoría de Productos Financieros
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/362bab01-4c41-449d-8934-9a4f0c2e6abd" />
 
 ## Descripción
 

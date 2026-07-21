@@ -126,6 +126,6 @@ El agente fue capaz de:
 
 David Vasquez Panduro
 
-Especialización en Ciencia de Datos, Deep Learning e GenAI
+Especialización en Ciencia de Datos, Deep Learning, Inteligencia Artificial Generativa
 
 Universidad Federal de Pernambuco (UFPE)
